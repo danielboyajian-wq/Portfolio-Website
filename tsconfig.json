@@ -19,7 +19,25 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@signals-sales-portfolio/*": ["./src/signals-sales-portfolio/*"]
+      ,
+      "@/components/*": [
+        "./src/signals-sales-portfolio/components/*",
+        "./src/components/*"
+      ],
+      "@/components/ui/*": [
+        "./src/signals-sales-portfolio/components/ui/*",
+        "./src/components/ui/*"
+      ],
+      "@/lib/*": [
+        "./src/signals-sales-portfolio/lib/*",
+        "./src/lib/*"
+      ],
+      "@/hooks/*": [
+        "./src/signals-sales-portfolio/hooks/*",
+        "./src/hooks/*"
+      ]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
